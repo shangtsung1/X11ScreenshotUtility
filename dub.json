@@ -1,0 +1,10 @@
+{
+	"authors": [
+		"Jordan"
+	],
+	"copyright": "Copyright © 2025, Jordan",
+        "description": "A minimal D application.",
+        "license": "MIT",
+        "name": "dscreen",
+        "libs": ["X11", "Xfixes"]
+}
